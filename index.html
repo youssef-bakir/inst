@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instructors - Front-end Courses</title>
+    <!-- Google Font: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header/Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">Front-end Courses</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#" aria-current="page">Instructors</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+                <a href="#" class="btn btn-primary">Become an Instructor</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero bg-light py-5">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold text-dark">Meet our Front-end Instructors</h1>
+            <p class="lead text-muted">Experienced developers sharing knowledge in a vibrant community.</p>
+            <div class="row justify-content-center mt-4">
+                <div class="col-md-6">
+                    <div class="input-group mb-3">
+                        <input type="text" id="searchInput" class="form-control" placeholder="Search by name or skill" aria-label="Search instructors">
+                        <select id="skillFilter" class="form-select" aria-label="Filter by skill">
+                            <option value="">All Skills</option>
+                            <option value="HTML">HTML</option>
+                            <option value="CSS">CSS</option>
+                            <option value="JS">JavaScript</option>
+                            <option value="React">React</option>
+                            <option value="Vue">Vue</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="stats mt-4">
+                <span class="badge bg-primary me-2">50+ Instructors</span>
+                <span class="badge bg-success me-2">100K Students</span>
+                <span class="badge bg-warning">10K Reviews</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters & Sorting -->
+    <section class="filters bg-white py-3 border-bottom">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <select id="sortSelect" class="form-select" aria-label="Sort instructors">
+                        <option value="popular">Most Popular</option>
+                        <option value="newest">Newest</option>
+                        <option value="rating">Highest Rating</option>
+                    </select>
+                </div>
+                <div class="col-md-6 text-end">
+                    <button id="viewToggle" class="btn btn-outline-secondary" aria-label="Toggle view">Grid View</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructors Grid -->
+    <section class="instructors py-5">
+        <div class="container">
+            <div id="instructorsGrid" class="row g-4">
+                <!-- Instructors will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Modal -->
+    <div class="modal fade" id="profileModal" tabindex="-1" aria-labelledby="profileModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="profileModalLabel">Instructor Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body" id="modalContent">
+                    <!-- Modal content will be populated dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container text-center">
+            <p>&copy; 2023 Front-end Courses. All rights reserved.</p>
+            <ul class="list-inline">
+                <li class="list-inline-item"><a href="#" class="text-light">Privacy</a></li>
+                <li class="list-inline-item"><a href="#" class="text-light">Terms</a></li>
+                <li class="list-inline-item"><a href="#" class="text-light">Support</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
