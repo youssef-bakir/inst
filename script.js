@@ -144,5 +144,5 @@ searchInput.addEventListener('input', filterAndSort);
 skillFilter.addEventListener('change', filterAndSort);
 sortSelect.addEventListener('change', filterAndSort);
 
-// Initial render
+// Initial render ببببببببببببب
 renderInstructors(instructors);
